@@ -656,7 +656,7 @@
                     </textual>
                 </text>
             </div>
-            <loop reference="%profile%.groups" reverse="true" v="v1">
+            <loop reference="%principal%.groups" reverse="true" v="v1">
                 <text paragraphStyle="PLAIN" v="v1">
                     <textual>
                         <script script="." v="v1"/>
@@ -680,7 +680,7 @@
                     </textual>
                 </text>
             </div>
-            <pagination reference="%profile%.groups" reverse="true" v="v1">
+            <pagination reference="%principal%.groups" reverse="true" v="v1">
                 <loop reference="$" v="v1">
                     <text paragraphStyle="PLAIN" v="v1">
                         <textual>

@@ -7,7 +7,7 @@
                     <textual>Email Confirmation</textual>
                 </title>
                 <text v="v1">
-                    <textual> Hello <script v="v1" script="%profile% .title"/> <script v="v1" script="%profile% .firstName"/> <script v="v1" script="%profile% .lastName"/>.</textual>
+                    <textual> Hello <script v="v1" script="%principal% .title"/> <script v="v1" script="%principal% .firstName"/> <script v="v1" script="%principal% .lastName"/>.</textual>
                 </text>
                 <text v="v1">
                     <textual>

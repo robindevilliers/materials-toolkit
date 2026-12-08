@@ -10087,7 +10087,7 @@
                     </cell>
                     <cell>
                         <text v="v1">
-                            <textual>%PROFILE%.groups</textual>
+                            <textual>%principal%.groups</textual>
                         </text>
                     </cell>
                 </row>
@@ -11395,7 +11395,7 @@
                     </cell>
                     <cell>
                         <text v="v1">
-                            <textual>%PROFILE%.groups</textual>
+                            <textual>%principal%.groups</textual>
                         </text>
                     </cell>
                 </row>
@@ -13505,7 +13505,7 @@
                 <textual>The Script Widget will execute a Plantain Script that will evaluate to a string value that will
                     be output where the Script tag is specified. The Script Widget is very useful in workflows to
                     display values that users have previously supplied. They are less useful, in the context of Pages
-                    since the only real values that are available are from the %profile% and %userdata% variables and
+                    since the only real values that are available are from the %principal% and %userdata% variables and
                     only if the current user is not anonymous.
                 </textual>
             </text>

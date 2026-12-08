@@ -20,7 +20,7 @@
     }
   },
   "style-guide-specials.page.xml": {
-    "%profile%.groups": {
+    "%principal%.groups": {
       "value": [
         "public",
         "authenticated",
@@ -121,26 +121,26 @@
     }
   },
   "email-confirmation.email.xml": {
-    "%profile% .username": {
+    "%principal% .username": {
       "value": "salted_lion"
     },
-    "%profile% .title": {
+    "%principal% .title": {
       "value": "sad_ape"
     },
-    "%profile% .lastName": {
+    "%principal% .lastName": {
       "value": "sunny_tick"
     },
-    "%profile% .firstName": {
+    "%principal% .firstName": {
       "value": "roasted_bear"
     }
   },
   "reset-password.email.xml": {
-    "%profile% .username": {
+    "%principal% .username": {
       "value": "angry_tiger"
     }
   },
   "test-email.email.xml": {
-    "%profile% .username": {
+    "%principal% .username": {
       "value": "angry_tiger"
     },
     "%phrase%": {
